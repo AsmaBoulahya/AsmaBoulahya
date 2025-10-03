@@ -24,9 +24,9 @@
 ---
 
 ## 🚀 Projets en vedette
-- 🎨 **Portfolio HTML & CSS** → [Lien du repo](#)
-- 📱 **Applications Kotlin (TPs & Exercices)** → [Lien du repo](#)
-- 🌍 **Site web Maroc (Projet)** → [Lien du repo](#)
+- 🎨 **To do list** → [Lien du repo](https://github.com/AsmaBoulahya/to-do-list.git)
+- 📱 **Applications Kotlin (TPs & Exercices)** → [Lien du repo](https://github.com/AsmaBoulahya/TP_Kotlin.git)
+- 🌍 **Site web Maroc (Projet)** → [Lien du repo](https://github.com/AsmaBoulahya/mon-projet-web.git)
 
 ---
 
